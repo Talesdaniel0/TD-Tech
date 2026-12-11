@@ -1,116 +1,71 @@
-<a href="https://freecad.org"><img src="/src/Gui/Icons/freecad.svg" height="100px" width="100px"></a>
+<a href="https://github.com/Talesdaniel0/TD-Tech"><img src="/src/Gui/Icons/freecad.svg" height="100px" width="100px"></a>
 
-### Your own 3D Parametric Modeler
+# TD Tech
 
-[Website](https://www.freecad.org) •
-[Documentation](https://wiki.freecad.org) •
-[Forum](https://forum.freecad.org/) •
-[Bug tracker](https://github.com/FreeCAD/FreeCAD/issues) •
-[Git repository](https://github.com/FreeCAD/FreeCAD) •
-[Blog](https://www.freecad.org/news/)
+### CAD 3D para casas, plantas e fachadas — by TD Labs
 
+O **TD Tech** é um programa de CAD 3D voltado para projetos de casas:
+plantas baixas, fachadas, cortes e perspectivas, com interface em português
+e ferramentas pensadas para montar a fachada peça por peça.
 
-[![Release](https://img.shields.io/github/release/freecad/freecad.svg)](https://github.com/freecad/freecad/releases/latest) [![Crowdin](https://d322cqt584bo4o.cloudfront.net/freecad/localized.svg)](https://crowdin.com/project/freecad)
+Ele é um **fork do [FreeCAD](https://github.com/FreeCAD/FreeCAD)**, o modelador
+3D paramétrico livre e de código aberto. Todo o crédito pela base do programa
+é da comunidade FreeCAD: o TD Tech mantém a licença **LGPL-2.1-or-later** do
+projeto original, os créditos dos autores e a compatibilidade de arquivos
+(`.FCStd`) e de módulos. Não somos o projeto FreeCAD oficial nem falamos por ele.
 
-<img src="/.github/images/partdesign.jpg" width="800"/>
+[Repositório do TD Tech](https://github.com/Talesdaniel0/TD-Tech) •
+[Projeto original (FreeCAD)](https://github.com/FreeCAD/FreeCAD) •
+[Documentação do FreeCAD](https://wiki.freecad.org) •
+[Como o rebrand foi feito](TD-TECH.md)
 
-Overview
---------
+## O que o TD Tech é
 
-* **Freedom to build what you want**  FreeCAD is an open-source parametric 3D
-modeler for designing real-life objects of any size. Parametric modeling lets
-you modify a design by changing parameters in its model history.
+* **Modelador 3D paramétrico** — desenhe em 2D, levante em 3D e altere o
+  projeto mudando parâmetros, sem refazer tudo.
+* **Foco em casas** — plantas, fachadas (platibanda, pedra, vidro, ripado,
+  pergolado), cortes e pranchas para apresentar ao cliente.
+* **Multiplataforma** — Windows, macOS e Linux.
+* **Tecnologia herdada do FreeCAD**:
+    * **OpenCASCADE** — núcleo de geometria
+    * **Coin3D** — visualização 3D
+    * **Python** — API ampla de automação e macros
+    * **Qt** — interface gráfica
 
-* **Create 3D from 2D and back** FreeCAD lets you sketch geometry-constrained
-2D shapes and use them as a base to build other objects. It also provides tools
-to adjust dimensions and create high-quality production drawings from 3D models.
+## Instalação
 
-* **Designed for your needs** FreeCAD is designed to fit a wide range of uses
-including product design, mechanical engineering and architecture,
-whether you are a hobbyist, programmer, experienced CAD user, student or teacher.
+Ainda não há instalador oficial do TD Tech publicado. A primeira compilação
+será feita a partir deste repositório (veja os próximos passos em
+[TD-TECH.md](TD-TECH.md)). Enquanto isso, quem quiser testar a base pode
+usar o [FreeCAD oficial](https://github.com/FreeCAD/FreeCAD/releases/latest) —
+os arquivos `.FCStd` são compatíveis.
 
-* **Cross platform** FreeCAD runs on Windows, macOS and Linux operating systems.
+## Compilando a partir do código
 
-* **Underlying technology**
-    * **OpenCASCADE** A powerful geometry kernel, the most important component of FreeCAD
-    * **Coin3D library** Open Inventor-compliant 3D scene representation model
-    * **Python** FreeCAD offers a broad Python API
-    * **Qt** Graphical user interface built with Qt
+O processo de compilação é o mesmo do FreeCAD. Veja o
+[Developers Handbook – Building FreeCAD](https://www.freecad.org/dev/setup/build/)
+para as instruções completas por plataforma.
 
+## Créditos e licença
 
-Installing
-----------
+* Base: **FreeCAD** — © 2001–hoje, contribuidores do FreeCAD.
+  Projeto original: https://github.com/FreeCAD/FreeCAD
+* TD Tech: marca, identidade visual e adaptações por **TD Labs**.
+* Licença: **LGPL-2.1-or-later** (arquivo [LICENSE](LICENSE)), a mesma do
+  projeto original. Bibliotecas de terceiros mantêm suas próprias licenças,
+  listadas na tela "Sobre" do programa.
 
-Precompiled packages for stable releases are available for Windows, macOS and Linux on the
-[latest releases page](https://github.com/FreeCAD/FreeCAD/releases/latest).
+## Ajuda e documentação
 
-On most Linux distributions, FreeCAD is also directly installable from the 
-software center application.
+A documentação do FreeCAD vale para o TD Tech, já que a base é a mesma:
 
-For weekly development releases visit the [releases page](https://github.com/FreeCAD/FreeCAD/releases/).
+- [Primeiros passos](https://wiki.freecad.org/Getting_started)
+- [Lista de recursos](https://wiki.freecad.org/Feature_list)
+- [Perguntas frequentes](https://wiki.freecad.org/FAQ/en)
+- [Bancadas de trabalho (workbenches)](https://wiki.freecad.org/Workbenches)
+- [Scripts em Python](https://wiki.freecad.org/Power_users_hub)
+- [Fórum do FreeCAD](https://forum.freecad.org)
 
-Other options are described on the [wiki Download page](https://wiki.freecad.org/Download).
-
-Compiling
----------
-
-See the [Developers Handbook – Building FreeCAD](https://www.freecad.org/dev/setup/build/)
-for build instructions.
-
-
-Reporting Issues
----------
-
-To report an issue please:
-
-- Consider posting to the [Forum](https://forum.freecad.org), [Discord](https://discord.com/invite/w2cTKGzccC) channel, or [Reddit](https://www.reddit.com/r/FreeCAD) to verify the issue; 
-- Search the existing [issues](https://github.com/FreeCAD/FreeCAD/issues) for potential duplicates; 
-- Use the most updated stable or [development versions](https://github.com/FreeCAD/FreeCAD/releases/) of FreeCAD; 
-- Post version info from `Help > About FreeCAD > Copy to clipboard`; 
-- Restart FreeCAD in safe mode `Help > Restart in safe mode` and try to reproduce the issue again. If the issue is resolved it can be fixed by deleting the FreeCAD config files.
-- Start recording a macro `Macro > Macro recording...` and repeat all steps. Stop recording after the issue occurs and upload the saved macro or copy the macro code in the issue; 
-- Post a Step-By-Step explanation on how to recreate the issue; 
-- Upload an example file (FCStd as ZIP file) to demonstrate the problem; 
-
-For more details see:
-
-- [Bug Tracker](https://github.com/FreeCAD/FreeCAD/issues)
-- [Reporting Issues and Requesting Features](https://github.com/FreeCAD/FreeCAD/issues/new/choose)
-- [Contributing](https://github.com/FreeCAD/FreeCAD/blob/main/CONTRIBUTING.md)
-- [Help Forum](https://forum.freecad.org/viewforum.php?f=3)
-
-Contributing Code
------------------
-
-Read the [contribution process](CONTRIBUTING.md) and the
-[contributor guidelines](contrib/guidelines/README.md) for practical advice on architecture,
-code reuse, implementation, UI design, testing, and review. The guides link to relevant
-sections of the [Developers Handbook](https://www.freecad.org/dev) and FEPs.
-
-> [!NOTE]
-The [FPA](https://fpa.freecad.org) offers developers the opportunity
-to apply for a grant to work on projects of their choosing. Check
-[jobs and funding](https://fpa.freecad.org/programs/job-offers) to know more.
-
-
-Usage & Getting Help
---------------------
-
-The FreeCAD wiki contains documentation on general usage and Python scripting.
-View these pages for more information:
-
-- [Getting started](https://wiki.freecad.org/Getting_started)
-- [Features list](https://wiki.freecad.org/Feature_list)
-- [Frequent questions](https://wiki.freecad.org/FAQ/en)
-- [Workbenches](https://wiki.freecad.org/Workbenches)
-- [Scripting](https://wiki.freecad.org/Power_users_hub)
-- [Developers Handbook](https://www.freecad.org/dev)
-
-The [FreeCAD forum](https://forum.freecad.org) is a great place
-to find help and solve specific problems when learning to use FreeCAD.
-
----
-
-<p>This project receives generous infrastructure support from
-  <a href="https://www.kipro-pcb.com/">KiCad Services Corp.</a>
-</p>
+Problemas específicos do TD Tech devem ser reportados neste repositório;
+problemas da base podem ser consultados no
+[bug tracker do FreeCAD](https://github.com/FreeCAD/FreeCAD/issues).

@@ -5,32 +5,32 @@ Language: Czech
 
 !insertmacro LANGFILE_EXT "Czech"
 
-${LangFileString} TEXT_WELCOME "Tento pomocník vás provede instalací FreeCADu.$\r$\n\
+${LangFileString} TEXT_WELCOME "Tento pomocník vás provede instalací TD Techu.$\r$\n\
 				$\r$\n\
 				$_CLICK"
 
 ${LangFileString} SecFileAssocTitle "Asociovat soubory"
 ${LangFileString} SecDesktopTitle "Ikonu na plochu"
 
-${LangFileString} SecCoreDescription "Soubory FreeCADu."
-${LangFileString} SecFileAssocDescription "Soubory s příponou .FCStd se automaticky otevřou v FreeCADu."
-${LangFileString} SecDesktopDescription "Ikonu FreeCADu na plochu."
+${LangFileString} SecCoreDescription "Soubory TD Techu."
+${LangFileString} SecFileAssocDescription "Soubory s příponou .FCStd se automaticky otevřou v TD Techu."
+${LangFileString} SecDesktopDescription "Ikonu TD Techu na plochu."
 
-${LangFileString} AlreadyInstalled "FreeCAD ${APP_SERIES_KEY2} je již nainstalován!$\r$\n\
-				Dou you nevertheles want to install FreeCAD over the existing version?"
+${LangFileString} AlreadyInstalled "TD Tech ${APP_SERIES_KEY2} je již nainstalován!$\r$\n\
+				Dou you nevertheles want to install TD Tech over the existing version?"
 
-${LangFileString} FinishPageRun "Spustit FreeCAD"
+${LangFileString} FinishPageRun "Spustit TD Tech"
 
-${LangFileString} UnNotInRegistryLabel "Nelze nalézt FreeCAD v registrech.$\r$\n\
+${LangFileString} UnNotInRegistryLabel "Nelze nalézt TD Tech v registrech.$\r$\n\
 					Zástupce na ploše a ve Start menu nebude smazán."
-${LangFileString} UnInstallRunning "Nejprve musíte zavřít FreeCAD!"
-${LangFileString} UnNotAdminLabel "Musíte mít administrátorská práva pro odinstalování FreeCADu!"
-${LangFileString} UnReallyRemoveLabel "Chcete opravdu smazat FreeCAD a všechny jeho komponenty?"
-${LangFileString} UnFreeCADPreferencesTitle 'Uživatelská nastavení FreeCADu'
+${LangFileString} UnInstallRunning "Nejprve musíte zavřít TD Tech!"
+${LangFileString} UnNotAdminLabel "Musíte mít administrátorská práva pro odinstalování TD Techu!"
+${LangFileString} UnReallyRemoveLabel "Chcete opravdu smazat TD Tech a všechny jeho komponenty?"
+${LangFileString} UnFreeCADPreferencesTitle 'Uživatelská nastavení TD Techu'
 
-${LangFileString} SecUnPreferencesDescription 'Smazat konfigurační adresář FreeCADu$\r$\n\
+${LangFileString} SecUnPreferencesDescription 'Smazat konfigurační adresář TD Techu$\r$\n\
 						$\"$AppPre\username\$\r$\n\
 						$AppSuff\$\r$\n\
 						${APP_DIR_USERDATA}$\")$\r$\n\
 						pro všechny uživatele.'
-${LangFileString} SecUnProgramFilesDescription "Odinstalovat FreeCAD a všechny jeho komponenty."
+${LangFileString} SecUnProgramFilesDescription "Odinstalovat TD Tech a všechny jeho komponenty."

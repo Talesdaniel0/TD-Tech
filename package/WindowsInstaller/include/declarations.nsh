@@ -24,13 +24,16 @@ Configuration and variables of FreeCAD installer
 # Fixme: FC should use different preferences folder for every release
 !define APP_DIR_USERDATA ${APP_NAME}
 #!define APP_DIR_USERDATA "${APP_NAME}${APP_VERSION_MAJOR}.${APP_VERSION_MINOR}"
-!define APP_SHORTCUT_INFO "${APP_NAME} - Your Own 3D Parametric Modeler"
-!define APP_INFO "Install/Uninstall ${APP_NAME}"
-!define APP_WEBPAGE "https://www.freecad.org/"
-!define APP_WEBPAGE_INFO "${APP_NAME} Website"
+# TD Tech: user-visible product name. APP_NAME (from ExeName) is intentionally
+# unchanged: it drives bin\FreeCAD.exe, registry keys and the install folder.
+!define APP_DISPLAY_NAME "TD Tech"
+!define APP_SHORTCUT_INFO "${APP_DISPLAY_NAME} - CAD para casas, plantas e fachadas"
+!define APP_INFO "Install/Uninstall ${APP_DISPLAY_NAME}"
+!define APP_WEBPAGE "https://github.com/Talesdaniel0/TD-Tech"
+!define APP_WEBPAGE_INFO "${APP_DISPLAY_NAME} Website"
 !define APP_WIKI "https://wiki.freecad.org/Main_Page"
-!define APP_WIKI_INFO "${APP_NAME} Wiki"
-!define APP_COPYRIGHT "${APP_NAME} is Copyright © 2001-${COPYRIGHT_YEAR} by the ${APP_NAME} Team"
+!define APP_WIKI_INFO "FreeCAD Wiki (upstream)"
+!define APP_COPYRIGHT "${APP_DISPLAY_NAME} by TD Labs, based on FreeCAD (Copyright © 2001-${COPYRIGHT_YEAR} FreeCAD contributors), LGPL"
 
 !define APP_RUN "bin\${APP_NAME}.exe"
 !define BIN_FREECAD "${APP_NAME}.exe"
