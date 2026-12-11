@@ -1,6 +1,6 @@
 [workspace]
 name = "TDTech"
-version = "1.0.0"
+version = "27.1.0"
 description = "pixi instructions for TD Tech (based on FreeCAD)"
 authors = ["looooo <sppedflyer@gmail.com>"]
 channels = ["conda-forge"]

@@ -17,20 +17,21 @@ README, instalador. Identificadores internos continuam `FreeCAD` de propósito.
 
 ### Nome e versão
 
-- `version.json`: `name` = `TDTech`, versão `1.0.0`, sufixo `dev`.
+- `version.json`: `name` = `TDTech`, versão interna `27.1.0`, sufixo `dev` (alinhada ao upstream).
   - Atenção: esse `name` **não é só exibição** — o `CMakeLists.txt` da raiz faz
     `project(${_PROJECT_NAME})` e o `src/Tools/sync_version.py` propaga o nome
     para empacotamento (ex.: `Name:` do spec Fedora, em minúsculas). Um nome
     com espaço ("TD Tech") quebraria o `project()` do CMake e o nome do
     pacote RPM. Por isso o identificador é `TDTech` e o nome de exibição
     "TD Tech" é aplicado nas superfícies visuais (abaixo).
-  - A versão foi reiniciada para 1.0.0 (produto novo). Risco conhecido:
-    complementos (addons) que verificam versão mínima do FreeCAD podem
-    estranhar um número menor que o upstream (27.x). Se isso aparecer na
-    prática, avaliar manter a numeração interna alinhada ao upstream e usar
-    1.0.0 só como versão comercial.
+  - A versão chegou a ser reiniciada para 1.0.0, mas a primeira compilação
+    completa mostrou o custo: 2 de 3.993 testes falharam porque o programa
+    se apresentava como mais antigo que o formato atual dos documentos
+    (migração BIM exigindo >= 1.1 e alfa de cor perdido na restauração).
+    Decisão: numeração interna alinhada ao upstream (27.1.0dev); "1.0" pode
+    ser usado como versão comercial do TD Tech nas superfícies de venda.
 - `pixi.toml`: nome/versão/descrição do workspace acompanhando `version.json`.
-- `package/fedora/freecad.spec`: `Name: tdtech`, `Version: 1.0.0~dev`
+- `package/fedora/freecad.spec`: `Name: tdtech`, `Version: 27.1.0~dev`
   (mesmo resultado que `sync_version.py --update` produziria).
 
 ### Nome de exibição no programa
@@ -40,7 +41,7 @@ README, instalador. Identificadores internos continuam `FreeCAD` de propósito.
   `applicationName` e `organizationName` **não** foram tocados: eles dirigem
   QSettings e caminhos de configuração.
 - `src/Gui/MainWindow.cpp` (`setWindowTitle`): o título da janela usa o
-  display name ("TD Tech 1.0.0dev", "arquivo.FCStd - TD Tech ...").
+  display name ("TD Tech 27.1.0dev", "arquivo.FCStd - TD Tech ...").
 - `src/Gui/SplashScreen.cpp`: o título do splash vem do display name e a
   condição do wordmark passou de `"FreeCAD"` para `"TD Tech"` (a versão
   continua desenhada por código, alinhada à direita em x=418, baseline y=158;

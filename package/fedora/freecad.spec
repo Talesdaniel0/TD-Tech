@@ -16,7 +16,7 @@
 
 Name:           tdtech
 Epoch:          1
-Version:        1.0.0~dev
+Version:        27.1.0~dev
 Release:        1%{?dist}
 
 Summary:        A general purpose 3D CAD modeler
