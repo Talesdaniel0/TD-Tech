@@ -2525,6 +2525,9 @@ void setAppNameAndIcon()
     else {
         QApplication::setApplicationName(QString::fromStdString(App::Application::getExecutableName()));
     }
+    // TD Tech: user-visible product name. applicationName/organizationName above are
+    // intentionally left unchanged because they drive QSettings and config paths.
+    QApplication::setApplicationDisplayName(QStringLiteral("TD Tech"));
     auto vendor = cfg.find("ExeVendor");
     if (vendor != cfg.end()) {
         QApplication::setOrganizationName(QString::fromUtf8(vendor->second.c_str()));
