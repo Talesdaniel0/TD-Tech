@@ -204,7 +204,12 @@ void AboutDialog::setupLabels()
         );
     }
 
-    QString exeName = qApp->applicationName();
+    // TD Tech: About shows the product display name; credits/license tabs below
+    // keep the original FreeCAD attribution intact.
+    QString exeName = qApp->applicationDisplayName();
+    if (exeName.isEmpty()) {
+        exeName = qApp->applicationName();
+    }
     std::map<std::string, std::string>& config = App::Application::Config();
     std::map<std::string, std::string>::iterator it;
     QString banner = QString::fromStdString(config["CopyrightInfo"]);
