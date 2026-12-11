@@ -3015,7 +3015,12 @@ QMdiArea* MainWindow::getMdiArea() const
 void MainWindow::setWindowTitle(const QString& string)
 {
     QString title;
-    QString appname = QCoreApplication::applicationName();
+    // TD Tech: show the product display name in the window title; the internal
+    // application name (FreeCAD) is kept for settings/config compatibility.
+    QString appname = QCoreApplication::applicationDisplayName();
+    if (appname.isEmpty()) {
+        appname = QCoreApplication::applicationName();
+    }
     if (appname.isEmpty()) {
         appname = QString::fromLatin1(App::Application::Config()["ExeName"].c_str());
     }
@@ -3027,8 +3032,12 @@ void MainWindow::setWindowTitle(const QString& string)
     bool showVersion = hGen->GetBool("ShowVersionInTitle", true);
 
     if (showVersion) {
-        // set main window title with FreeCAD Version
+        // set main window title with application name and version
         title = QString::fromStdString(App::Application::getNameWithVersion());
+        const QString internalName = QCoreApplication::applicationName();
+        if (!internalName.isEmpty() && title.startsWith(internalName)) {
+            title.replace(0, internalName.size(), appname);
+        }
     }
     else {
         title = appname;
