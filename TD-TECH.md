@@ -148,16 +148,37 @@ git merge upstream/main   # ou rebase, conforme a estratégia do momento
   e ajustar `pixi.toml` / `package/fedora/freecad.spec` se necessário.
 - Nunca aceitar um merge que apague os créditos/licença do FreeCAD.
 
+## Bancada Casa v1
+
+Nova bancada Python em `src/Mod/Casa/` (opção `BUILD_CASA`, ligada por
+padrão, depende só de `BUILD_PART`), aparece no seletor como **Casa**:
+
+- 17 peças paramétricas (`Part::FeaturePython`, propriedades em
+  português, medidas em mm): terreno com calçada, parede/bloco, porta,
+  janela, janela redonda, vidro grande, pedra, ripado vertical,
+  laje/platibanda, telhado 2 águas, telhado 1 água, pergolado/brise,
+  pilar, portão de garagem, muro, grade e árvore.
+- Modelos prontos: **Casa moderna (referência)** 8×10 m, **Casa
+  clássica** e **Começar em branco** (só terreno), agrupados com nomes
+  claros.
+- Vistas: **Ver fachada** (frontal ortográfica enquadrada), **Ver
+  perspectiva** (isométrica) e **Exportar imagem da fachada** (PNG da
+  vista ativa).
+- Ícones SVG originais azuis em `src/Mod/Casa/Resources/icons/`;
+  documentação em `src/Mod/Casa/README.md`.
+- Limitações v1: peças de apresentação sobre a parede (sem abrir vão),
+  uma cor por peça, sem cotas/prancha automática.
+
 ## Próximos passos
 
-1. Liberar o repositório `Talesdaniel0/TD-Tech` para o app do Muse no
-   GitHub e enviar (push) a branch `td-tech-brand`.
-2. Habilitar o GitHub Actions no fork e fazer a **primeira compilação**
-   (Windows x86_64) para validar o rebrand de ponta a ponta e gerar o
-   primeiro instalador TD Tech.
-3. Conferir visualmente splash, ícone, título da janela e tela "Sobre" no
-   build real; ajustar a arte se necessário.
-4. Bancada **Casa**: montar fachada peça por peça, modelos de casa prontos e
-   interface em português (workbench Python sobre a base atual).
-5. Decidir, com o build na mão: perfil de configuração próprio (trocar
+1. Fazer a **primeira compilação** (Windows x86_64 via GitHub Actions:
+   workflow "FreeCAD CI approved" na branch `td-tech-brand`) para
+   validar rebrand + Bancada Casa de ponta a ponta e gerar o primeiro
+   instalador TD Tech.
+2. Conferir visualmente splash, ícone, título da janela, tela "Sobre" e
+   a Bancada Casa (peças, modelos, vistas) no build real; ajustar o que
+   precisar.
+3. Bancada Casa v2: prancha TechDraw automática (fachadas, planta,
+   cortes), cotas, abertura de vãos e biblioteca de modelos.
+4. Decidir, com o build na mão: perfil de configuração próprio (trocar
    `ExeName`/`ExeVendor`) e estratégia de versão para addons.

@@ -117,6 +117,10 @@ if(BUILD_MEASURE)
     add_subdirectory(Measure)
 endif(BUILD_MEASURE)
 
+if(BUILD_CASA)
+    add_subdirectory(Casa)
+endif(BUILD_CASA)
+
 if(BUILD_TECHDRAW)
     add_subdirectory(TechDraw)
 endif(BUILD_TECHDRAW)
