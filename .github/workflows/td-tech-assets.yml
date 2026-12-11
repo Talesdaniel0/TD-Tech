@@ -1,0 +1,25 @@
+name: TD Tech assets
+on:
+  push:
+    branches: [td-tech-brand]
+    paths: ['tools/td-tech/assets/**']
+  workflow_dispatch: ~
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: td-tech-brand
+      - name: Aplicar icones binarios
+        run: python3 tools/td-tech/apply_assets.py
+      - name: Commitar binarios e remover payload
+        run: |
+          git config user.name "TD Labs"
+          git config user.email "talesdanielba@gmail.com"
+          rm -rf tools/td-tech/assets
+          git add -A
+          git diff --cached --quiet || git commit -m "TD Tech: icones binarios aplicados via Actions"
+          git push origin td-tech-brand
