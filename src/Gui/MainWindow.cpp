@@ -3017,7 +3017,7 @@ void MainWindow::setWindowTitle(const QString& string)
     QString title;
     // TD Tech: show the product display name in the window title; the internal
     // application name (FreeCAD) is kept for settings/config compatibility.
-    QString appname = QCoreApplication::applicationDisplayName();
+    QString appname = QApplication::applicationDisplayName();
     if (appname.isEmpty()) {
         appname = QCoreApplication::applicationName();
     }
