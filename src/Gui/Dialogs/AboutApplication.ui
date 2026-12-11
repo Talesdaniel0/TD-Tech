@@ -108,6 +108,16 @@
           </layout>
          </item>
          <item>
+          <widget class="QLabel" name="labelTDTechCredit">
+           <property name="text">
+            <string notr="true">TD Tech — Desenvolvido por TD Labs · Baseado no FreeCAD (LGPL)</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+         <item>
           <layout class="QGridLayout" name="boxVersion" rowstretch="0,0,0,0,0,0,0">
            <property name="margin">
             <number>0</number>
