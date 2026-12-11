@@ -66,6 +66,8 @@
 	<string>6.0</string>
 	<key>CFBundleLongVersionString</key>
 	<string></string>
+	<key>CFBundleDisplayName</key>
+	<string>TD Tech</string>
 	<key>CFBundleName</key>
 	<string>NAME_STRING_FROM_CMAKE</string>
 	<key>CFBundlePackageType</key>

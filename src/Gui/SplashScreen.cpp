@@ -379,7 +379,11 @@ QPixmap SplashScreen::splashImage()
         "SplashWarningColor"
     );
     if (tc != App::Application::Config().end() && wc != App::Application::Config().end()) {
-        QString title = qApp->applicationName();
+        // TD Tech: splash shows the product display name (artwork wordmark).
+        QString title = qApp->applicationDisplayName();
+        if (title.isEmpty()) {
+            title = qApp->applicationName();
+        }
         const std::string major = App::Application::Config()["BuildVersionMajor"];
         const std::string minor = App::Application::Config()["BuildVersionMinor"];
         const std::string point = App::Application::Config()["BuildVersionPoint"];
@@ -426,7 +430,7 @@ QPixmap SplashScreen::splashImage()
 
         QColor color(QString::fromStdString(tc->second));
         QColor warningColor(QString::fromStdString(wc->second));
-        if (usingDefaultSplash && title == QStringLiteral("FreeCAD") && color.isValid()) {
+        if (usingDefaultSplash && title == QStringLiteral("TD Tech") && color.isValid()) {
             QFont numberFont = painter.font();
             if (!customFontApplied) {
                 numberFont = defaultSplashFont(numberFont);
@@ -436,7 +440,8 @@ QPixmap SplashScreen::splashImage()
 
             const QFontMetricsF numberMetrics(numberFont);
             const QRectF numberBounds = numberMetrics.boundingRect(versionText);
-            // Match the version line to the wordmark geometry in freecadsplash.svg.
+            // Match the version line to the wordmark geometry in freecadsplash.svg
+            // (TD Tech artwork: wordmark right edge x=418, version baseline y=158).
             constexpr qreal versionRight = 418;
             constexpr qreal versionBaseline = 158;
             const qreal numberPosition = versionRight - numberBounds.right();
@@ -467,8 +472,8 @@ QPixmap SplashScreen::splashImage()
         fontExe.setPointSizeF(20.0);
         QFontMetrics metricExe(fontExe);
         int l = QtTools::horizontalAdvance(metricExe, title);
-        if (title == QLatin1String("FreeCAD")) {
-            l = 0.0;  // "FreeCAD" text is already part of the splashscreen, version goes below it
+        if (title == QLatin1String("TD Tech")) {
+            l = 0.0;  // "TD Tech" text is already part of the splashscreen, version goes below it
         }
         int w = splash_image.width();
         int h = splash_image.height();
@@ -493,8 +498,8 @@ QPixmap SplashScreen::splashImage()
         if (color.isValid()) {
             painter.setPen(color);
             painter.setFont(fontExe);
-            if (title != QLatin1String("FreeCAD")) {
-                // FreeCAD's Splashscreen already contains the EXE name, no need to draw it
+            if (title != QLatin1String("TD Tech")) {
+                // The TD Tech splashscreen already contains the product name, no need to draw it
                 painter.drawText(x, y, title);
             }
             painter.setFont(fontVer);

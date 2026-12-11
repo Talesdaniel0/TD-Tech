@@ -206,7 +206,9 @@ int main(int argc, char** argv)
     App::Application::Config()["ExeName"] = "FreeCAD";
     App::Application::Config()["ExeVendor"] = "FreeCAD";
     App::Application::Config()["AppDataSkipVendor"] = "true";
-    App::Application::Config()["MaintainerUrl"] = "https://freecad.org";
+    // TD Tech: About dialog links to our fork; upstream FreeCAD credit is kept
+    // in the About credits/license tabs and in README.md / TD-TECH.md.
+    App::Application::Config()["MaintainerUrl"] = "https://github.com/Talesdaniel0/TD-Tech";
 
     // set the banner (for logging and console)
     App::Application::Config()["CopyrightInfo"] = sBanner;
@@ -215,9 +217,9 @@ int main(int argc, char** argv)
     App::Application::Config()["StartWorkbench"] = "PartDesignWorkbench";
     // App::Application::Config()["HiddenDockWindow"] = "Property editor";
     App::Application::Config()["SplashAlignment"] = "Bottom|Left";
-    App::Application::Config()["SplashTextColor"] = "#418FDE";
+    App::Application::Config()["SplashTextColor"] = "#4095C9";
     App::Application::Config()["SplashWarningColor"] = "#CA333B";
-    App::Application::Config()["SplashInfoColor"] = "#212529";
+    App::Application::Config()["SplashInfoColor"] = "#123A5F";
     App::Application::Config()["SplashInfoPosition"] = "6,75";
     App::Application::Config()["DesktopFileName"] = "org.freecad.FreeCAD";
 
