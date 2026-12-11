@@ -11,32 +11,32 @@ ${LangFileString} TEXT_WELCOME "Этот мастер проведет вас ч
 				$\r$\n\
 				$_CLICK"
 
-${LangFileString} TEXT_FINISH_WEBSITE "Перейти на freecad.org за новостями, поддержкой и советами"
+${LangFileString} TEXT_FINISH_WEBSITE "Перейти на github.com/Talesdaniel0/TD-Tech за новостями, поддержкой и советами"
 
 ${LangFileString} SecFileAssocTitle "Ассоциации файлов"
 ${LangFileString} SecDesktopTitle "Значок на рабочем столе"
 
-${LangFileString} SecCoreDescription "Файлы FreeCAD."
-${LangFileString} SecFileAssocDescription "Файлы с расширением .FCStd будут автоматически открываться в FreeCAD."
-${LangFileString} SecDesktopDescription "Значок FreeCAD на рабочем столе."
+${LangFileString} SecCoreDescription "Файлы TD Tech."
+${LangFileString} SecFileAssocDescription "Файлы с расширением .FCStd будут автоматически открываться в TD Tech."
+${LangFileString} SecDesktopDescription "Значок TD Tech на рабочем столе."
 
-${LangFileString} AlreadyInstalled "FreeCAD ${APP_SERIES_KEY2} уже установлен!$\r$\n\
-				Вы все равно хотите установить FreeCAD поверх существующей версии?"
-${LangFileString} NewerInstalled "Вы пытаетесь установить более старую версию FreeCAD, чем уже установленная.$\r$\n\
-				  Если вы действительно хотите этого, то сначала необходимо удалить существующий FreeCAD $OldVersionNumber."
+${LangFileString} AlreadyInstalled "TD Tech ${APP_SERIES_KEY2} уже установлен!$\r$\n\
+				Вы все равно хотите установить TD Tech поверх существующей версии?"
+${LangFileString} NewerInstalled "Вы пытаетесь установить более старую версию TD Tech, чем уже установленная.$\r$\n\
+				  Если вы действительно хотите этого, то сначала необходимо удалить существующий TD Tech $OldVersionNumber."
 
-${LangFileString} FinishPageRun "Запустить FreeCAD"
+${LangFileString} FinishPageRun "Запустить TD Tech"
 
-${LangFileString} UnNotInRegistryLabel "Не удалось найти FreeCAD в реестре.$\r$\n\
+${LangFileString} UnNotInRegistryLabel "Не удалось найти TD Tech в реестре.$\r$\n\
 					Ярлыки на рабочем столе и в меню Пуск не будут удалены."
-${LangFileString} UnInstallRunning "Вы должны сначала закрыть FreeCAD!"
-${LangFileString} UnNotAdminLabel "Необходимо иметь права администратора для удаления FreeCAD!"
-${LangFileString} UnReallyRemoveLabel "Вы действительно хотите полностью удалить FreeCAD и все его компоненты?"
-${LangFileString} UnFreeCADPreferencesTitle 'Пользовательские настройки FreeCAD'
+${LangFileString} UnInstallRunning "Вы должны сначала закрыть TD Tech!"
+${LangFileString} UnNotAdminLabel "Необходимо иметь права администратора для удаления TD Tech!"
+${LangFileString} UnReallyRemoveLabel "Вы действительно хотите полностью удалить TD Tech и все его компоненты?"
+${LangFileString} UnFreeCADPreferencesTitle 'Пользовательские настройки TD Tech'
 
-${LangFileString} SecUnPreferencesDescription 'Удалить настройки FreeCAD$\r$\n\
+${LangFileString} SecUnPreferencesDescription 'Удалить настройки TD Tech$\r$\n\
 						(каталог $\"$AppPre\username\$\r$\n\
 						$AppSuff\$\r$\n\
 						${APP_DIR_USERDATA}$\")$\r$\n\
 						для вас или для всех пользователей (если вы администратор).'
-${LangFileString} SecUnProgramFilesDescription "Удалить FreeCAD и все его компоненты."
+${LangFileString} SecUnProgramFilesDescription "Удалить TD Tech и все его компоненты."

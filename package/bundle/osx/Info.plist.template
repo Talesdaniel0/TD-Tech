@@ -16,6 +16,8 @@
 	<string>6.0</string>
 	<key>CFBundleLongVersionString</key>
 	<string></string>
+	<key>CFBundleDisplayName</key>
+	<string>TD Tech</string>
 	<key>CFBundleName</key>
 	<string>APPLICATION_MENU_NAME</string>
 	<key>CFBundlePackageType</key>
